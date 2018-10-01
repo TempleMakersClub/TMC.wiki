@@ -3,7 +3,7 @@
 - Brainstormed logo ideas
 - Discussed setting up a bank account with PNC
 - Need to work on Servo motor and DC motor running at the same time
-- Thang created Facebook Page
+- Thang created Facebook Page: https://www.facebook.com/Temple-Maker-Club-272789743365719/?modal=admin_todo_tour
 
 ### 09/24/18
 -	Test Drivers on the Beaglebone
