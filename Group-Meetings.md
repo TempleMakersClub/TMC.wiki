@@ -1,3 +1,7 @@
+### 10/01/18
+- Discussed basic DIY projects for newcomers
+- Brainstormed logo ideas
+- Discussed setting up a bank account with PNC
 ### 09/24/18
 -	Test Drivers on the Beaglebone
 -	Find a computer with Ubuntu and 64GB Storage
