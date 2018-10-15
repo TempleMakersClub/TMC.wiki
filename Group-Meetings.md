@@ -1,3 +1,7 @@
+### 10/15/18
+- Ensure the car's wires are properly connected
+- Attempted troubleshooting of servo motors
+
 ### 10/01/18
 - Discussed basic DIY projects for newcomers
 - Brainstormed logo ideas
